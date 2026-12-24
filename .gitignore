@@ -1,0 +1,32 @@
+# Upstream Git metadata kept for reference only.
+.upstream-git/
+
+# Local development output.
+node_modules/
+**/node_modules/
+logs/
+**/logs/
+upload/
+**/upload/
+*.log
+*.db
+*.db-shm
+*.db-wal
+
+# Build and editor artifacts.
+dist/
+**/dist/
+!sonic/resources/template/theme/default-theme-anatole/dist/
+!sonic/resources/template/theme/default-theme-anatole/dist/**
+.DS_Store
+.idea/
+**/.idea/
+.vscode/*
+!.vscode/extensions.json
+**/.vscode/*
+!**/.vscode/extensions.json
+*.local
+__debug_bin
+
+# Sonic runtime files.
+sonic/sonic
